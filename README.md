@@ -58,6 +58,8 @@ appears. Any sign of work resets the streak.
 
 ## Install
 
+**v0.1.3** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.1.2, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-dispatcher-backoff/releases/tag/v0.1.3)
+
 Releases are published on
 [Forgejo](https://git.syntaxbyexample.com/intpa/ssbu-dispatcher-backoff/releases)
 and mirrored on
